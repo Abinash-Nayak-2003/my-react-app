@@ -1,0 +1,179 @@
+/* 🔥 BACKDROP WITH BLUR */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* UPDATED */
+  animation: fadeIn 0.3s ease;
+}
+
+/* 🟥 MAIN CONTAINER */
+.modal-container {
+  background: linear-gradient(180deg, #1a1a1a, #0d0d0d);
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 92%;
+  max-width: 750px;
+  position: relative;
+  box-shadow: 0px 0px 15px rgba(255, 0, 0, 0.2);
+  animation: scaleIn 0.3s ease;
+  overflow-y: auto;
+  max-height: 90vh;
+  z-index: 10000; /* UPDATED */
+}
+
+/* ❌ CLOSE BUTTON */
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 1.5rem;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-close:hover {
+  color: red;
+}
+
+/* 🎬 TITLE */
+.modal-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* 📄 OVERVIEW */
+.modal-overview {
+  font-size: 1rem;
+  opacity: 0.8;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+/* 🎥 TRAILER */
+.modal-trailer {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+/* ❗ IF NO TRAILER */
+.modal-no-trailer {
+  font-style: italic;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* ⭐ CAST TITLE */
+.modal-cast-title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* 👥 CAST LIST */
+.modal-cast-container {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.modal-cast-container::-webkit-scrollbar {
+  height: 6px;
+}
+.modal-cast-container::-webkit-scrollbar-thumb {
+  background: red;
+  border-radius: 10px;
+}
+
+/* CAST CARD */
+.modal-cast-card {
+  width: 90px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.modal-cast-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.modal-cast-name {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+/* ▶ WATCH BUTTON */
+.modal-watch-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: red;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.modal-watch-btn:hover {
+  background-color: #ff3b3b;
+}
+
+/* 🔄 ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+/* ⭐ Rating Row */
+.modal-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.rating-badge {
+  background: red;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+}
+
+.rating-votes {
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
